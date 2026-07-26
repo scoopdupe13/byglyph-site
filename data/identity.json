@@ -1,0 +1,103 @@
+{
+  "groups": [
+    {
+      "label": "Brand 01",
+      "name": "Mitti — Premium Indian Tea",
+      "description": "A premium Indian tea brand built around three regional blends — Masala Chai, South Indian Filter, and Kashmiri Kahwa. Full identity system spanning wordmark, jar labels, and product photography, with each blend carrying its own colour story.",
+      "images": [
+        {
+          "title": "Wordmark",
+          "image": "images/mitti/mitti-logo.jpeg",
+          "description": "The MITTI serif wordmark on warm cream — restrained and classic, letting the tea speak for itself.",
+          "contain": true
+        },
+        {
+          "title": "Masala Chai — Label",
+          "image": "images/mitti/mitti_masalachai.jpg",
+          "description": "Bold. Spiced. Grounding. Terracotta base with hand-illustrated cinnamon and star anise.",
+          "contain": true
+        },
+        {
+          "title": "South Indian Filter — Packaging",
+          "image": "images/mitti/mittifilter-jar_.jpeg",
+          "description": "Dark. Robust. Ritualistic. Deep green label with a brass lid, styled for filter coffee culture."
+        },
+        {
+          "title": "Kashmiri Kahwa — Packaging",
+          "image": "images/mitti/mittikahwa-jar.jpeg",
+          "description": "Delicate. Floral. Elevated. Midnight-blue label with an almond illustration, styled with dried flowers."
+        },
+        {
+          "title": "Kashmiri Kahwa — Label",
+          "image": "images/mitti/mittikahwa-label.jpg",
+          "description": "Delicate. Floral. Elevated. Full label artwork on navy, almond motif centred beneath the wordmark.",
+          "contain": true
+        }
+      ]
+    },
+    {
+      "label": "Brand 02",
+      "name": "Dusk — Study Companion App",
+      "description": "A complete visual identity system for Dusk, a calm study companion for students who do their best work at night. Logo, colour system, typography, and voice guidelines built around one idea: a desk lamp glowing after everyone else has gone to sleep.",
+      "images": [
+        {
+          "title": "The Mark",
+          "image": "images/dusk/dusk-logo.jpeg",
+          "description": "A single soft bulb shape on deep navy — warm light sitting in darkness."
+        },
+        {
+          "title": "Guidelines — Cover",
+          "image": "images/dusk/dusk-slide1.jpeg",
+          "description": "Brand identity guidelines cover, setting the tone: focused, calm, intelligent, warm, minimal."
+        },
+        {
+          "title": "Logo System",
+          "image": "images/dusk/dusk-slide2.jpeg",
+          "description": "The bulb mark explained — not a literal lamp, just the idea of one, in primary and reversed variants."
+        },
+        {
+          "title": "Colour Palette",
+          "image": "images/dusk/dusk-slide3.jpeg",
+          "description": "Amber, deep navy, and warm cream — three colours, two roles, one mood."
+        },
+        {
+          "title": "Typography",
+          "image": "images/dusk/dusk-slide4.jpeg",
+          "description": "DM Serif Display paired with DM Sans — literary warmth meets functional clarity."
+        },
+        {
+          "title": "Brand Voice",
+          "image": "images/dusk/dusk-slide5.jpeg",
+          "description": "Calm, not cold. Poetic, not vague. Confident, not loud — the voice behind every notification."
+        }
+      ]
+    },
+    {
+      "label": "Brand 03",
+      "name": "Still. — Mindfulness App",
+      "description": "Identity and product design for Still, a minimalist mindfulness app built around presence over noise. App icon, wordmark, and full UI system for focus sessions, breathing exercises, and daily check ins.",
+      "images": [
+        {
+          "title": "App Icon",
+          "image": "images/still/still-icon.jpeg",
+          "description": "Two bars and a dot — a pause symbol softened into a mark, on warm cream."
+        },
+        {
+          "title": "Wordmark",
+          "image": "images/still/still-logo.jpeg",
+          "description": "Still. — lowercase, full stop included. Says exactly what it means."
+        },
+        {
+          "title": "On the Home Screen",
+          "image": "images/still/still-phone.jpeg",
+          "description": "The icon sitting among everyday apps — quiet, not competing for attention."
+        },
+        {
+          "title": "Product UI",
+          "image": "images/still/still-ui.jpeg",
+          "description": "Full session flow — intention setting, breathing exercise, focus timer, and weekly insights, in dark charcoal and amber."
+        }
+      ]
+    }
+  ]
+}

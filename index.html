@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>BY.GLYPH — Independent Creative Studio</title>
+<meta name="description" content="Selected works by BY.GLYPH — sports covers, movies/shows posters, and brand identity systems, crafted with editorial restraint."/>
+<meta name="theme-color" content="#050505"/>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", user => {
+      if (!user) {
+        window.netlifyIdentity.on("login", () => {
+          document.location.href = "/admin/";
+        });
+      }
+    });
+  }
+</script>
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<header>
+  <div class="nav-pill glass-panel">
+    <a class="nav-logo" href="/">BY.GLYPH</a>
+    <span class="nav-divider"></span>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero film-grain">
+  <div class="hero-bg"></div>
+
+  <div class="sculpture-wrap">
+    <div class="sculpture">
+      <div class="sculpture-glow"></div>
+      <div class="sculpture-spin">
+        <svg viewBox="0 0 400 400" width="100%" height="100%">
+          <defs>
+            <radialGradient id="chromeA" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#f5f6f8"/>
+              <stop offset="35%" stop-color="#b9bec7"/>
+              <stop offset="55%" stop-color="#3a3f47"/>
+              <stop offset="72%" stop-color="#6d7481"/>
+              <stop offset="100%" stop-color="#0a0a0c"/>
+            </radialGradient>
+            <radialGradient id="chromeSpec" cx="70%" cy="20%" r="35%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.9)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+            </radialGradient>
+            <filter id="soft"><feGaussianBlur stdDeviation="0.6"/></filter>
+          </defs>
+          <g filter="url(#soft)">
+            <path fill="url(#chromeA)" d="M200,40 C285,40 350,115 350,200 C350,280 300,360 210,360 C120,360 50,300 50,205 C50,120 115,40 200,40 Z">
+              <animate attributeName="d" dur="14s" repeatCount="indefinite" values="
+                M200,40 C285,40 350,115 350,200 C350,280 300,360 210,360 C120,360 50,300 50,205 C50,120 115,40 200,40 Z;
+                M205,55 C300,50 345,130 340,210 C335,290 285,355 195,350 C110,345 55,285 60,195 C65,115 120,60 205,55 Z;
+                M200,40 C285,40 350,115 350,200 C350,280 300,360 210,360 C120,360 50,300 50,205 C50,120 115,40 200,40 Z"/>
+            </path>
+            <ellipse cx="160" cy="130" rx="90" ry="55" fill="url(#chromeSpec)"/>
+          </g>
+        </svg>
+      </div>
+      <div class="sculpture-sheen"></div>
+    </div>
+  </div>
+
+  <div class="hero-topline text-eyebrow">
+    <span>Independent · Est. 2024</span>
+    <span>Portfolio — Vol. 01</span>
+  </div>
+
+  <div class="hero-content">
+    <h1 class="hero-title text-display">
+      <span class="reveal-wrap" data-reveal><span class="reveal-inner chrome-text">BY.</span></span>
+      <span class="reveal-wrap" data-reveal><span class="reveal-inner chrome-text">GLYPH</span></span>
+    </h1>
+    <p class="hero-sub text-muted">An independent graphic design studio building bold, editorial identities for sports, cinema, and modern brands.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-solid"><span class="shine"></span>View Work <span class="arrow">→</span></a>
+      <a href="#contact" class="btn btn-outline"><span class="shine"></span>Contact <span class="arrow">→</span></a>
+    </div>
+  </div>
+
+  <div class="scroll-cue text-eyebrow">
+    <span class="l"></span>Scroll<span class="l"></span>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <div>
+        <div class="section-eyebrow text-eyebrow"><span>01</span><span class="l"></span><span>Selected Work</span></div>
+        <h2 class="section-title text-display">
+          <span class="reveal-wrap" data-reveal><span class="reveal-inner">Selected</span></span>
+          <span class="reveal-wrap" data-reveal><span class="reveal-inner chrome-text">Work</span></span>
+        </h2>
+      </div>
+      <p class="text-muted">A curated selection of recent projects across sport, cinema, and identity — each built on restraint, contrast, and intention.</p>
+    </div>
+
+    <div class="work-grid">
+      <a class="work-card" data-reveal-card href="work/sports.html">
+        <div class="work-card-bg" style="background-image:linear-gradient(135deg, rgba(201,168,118,0.22), rgba(0,0,0,0.55)), url('images/sports/PHELPS.png');"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-top text-eyebrow"><span>I</span><span>04 Projects</span></div>
+          <div>
+            <h3 class="text-display">Sports Covers</h3>
+            <p class="text-muted">Editorial covers exploring motion, grit, and cinematic sports iconography.</p>
+            <div class="work-card-cta">View Collection <span>→</span></div>
+          </div>
+        </div>
+      </a>
+
+      <a class="work-card" data-reveal-card href="work/movies.html">
+        <div class="work-card-bg" style="background-image:linear-gradient(135deg, rgba(178,58,46,0.20), rgba(0,0,0,0.55)), url('images/movies/dead_poets_society.png');"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-top text-eyebrow"><span>II</span><span>07 Projects</span></div>
+          <div>
+            <h3 class="text-display">Movies/Shows Posters</h3>
+            <p class="text-muted">One sheets blending photographic restraint with modernist typography.</p>
+            <div class="work-card-cta">View Collection <span>→</span></div>
+          </div>
+        </div>
+      </a>
+
+      <a class="work-card" data-reveal-card href="work/identity.html">
+        <div class="work-card-bg" style="background-image:linear-gradient(135deg, rgba(120,140,200,0.18), rgba(0,0,0,0.55)), url('images/dusk/dusk-logo.jpeg');"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-card-top text-eyebrow"><span>III</span><span>03 Projects</span></div>
+          <div>
+            <h3 class="text-display">Brand Identity</h3>
+            <p class="text-muted">Complete identity systems — mark, wordmark, voice, and applications.</p>
+            <div class="work-card-cta">View Collection <span>→</span></div>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-eyebrow text-eyebrow"><span>02</span><span class="l"></span><span>About</span></div>
+    <h2 class="section-title text-display" style="max-width:60rem;">
+      <span class="reveal-wrap" data-reveal><span class="reveal-inner">A studio of one,</span></span><br/>
+      <span class="reveal-wrap" data-reveal><span class="reveal-inner chrome-text">obsessed with craft.</span></span>
+    </h2>
+
+    <div class="about-grid">
+      <div class="about-col about-col-1">
+        <div class="text-eyebrow" style="margin-bottom:16px;">Introduction</div>
+        <p class="text-muted">BY.GLYPH is an independent graphic design practice working at the intersection of sport, cinema, and brand. Every piece is treated as an object — considered, edited, and finished with intent.</p>
+      </div>
+      <div class="about-col about-col-2">
+        <div class="text-eyebrow" style="margin-bottom:16px;">Philosophy</div>
+        <p class="text-muted">Restraint over spectacle. Contrast over noise. The best work carries a quiet confidence — it doesn't demand attention, it earns it. Typography is the frame. Silence is the material.</p>
+      </div>
+      <div class="about-col about-col-3">
+        <div class="text-eyebrow" style="margin-bottom:16px;">Services</div>
+        <ul class="service-list">
+          <li><span>Graphic Design Posters</span><span class="arrow">→</span></li>
+          <li><span>Brand Identity</span><span class="arrow">→</span></li>
+          <li><span>Social Media Design</span><span class="arrow">→</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="min-height:100svh;">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="section-eyebrow text-eyebrow"><span>03</span><span class="l"></span><span>Contact</span></div>
+      <h2 class="section-title text-display">
+        <span class="reveal-wrap" data-reveal><span class="reveal-inner">Let's build</span></span><br/>
+        <span class="reveal-wrap" data-reveal><span class="reveal-inner">something</span></span><br/>
+        <span class="reveal-wrap" data-reveal><span class="reveal-inner chrome-text">unforgettable.</span></span>
+      </h2>
+
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:studio.byglyph@gmail.com">
+          <div><div class="text-eyebrow">Email</div><div class="val">studio.byglyph@gmail.com</div></div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="contact-link" href="https://instagram.com/by.glyph" target="_blank" rel="noreferrer">
+          <div><div class="text-eyebrow">Instagram</div><div class="val">@by.glyph</div></div>
+          <span class="arrow">→</span>
+        </a>
+        <a class="contact-link" href="https://www.behance.net/anikesharya" target="_blank" rel="noreferrer">
+          <div><div class="text-eyebrow">Behance</div><div class="val">anikesharya</div></div>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="form-wrap">
+      <div class="form-glow"></div>
+      <form class="glass-panel" id="contactForm" action="https://formspree.io/f/mqergeep" method="POST">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="projectType">Project Type</label>
+          <input id="projectType" name="projectType" type="text" placeholder="Sports · Poster · Identity · Social">
+        </div>
+        <div class="field">
+          <label for="budget">Budget (USD)</label>
+          <input id="budget" name="budget" type="text" placeholder="e.g. $5k – $15k">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <div class="form-footer">
+          <span id="formStatus">Replies within 48 hours.</span>
+          <button type="submit" class="btn btn-solid" id="submitBtn"><span class="shine"></span>Send Inquiry <span class="arrow">→</span></button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-wrap text-eyebrow">
+    <span>© 2026 BY.GLYPH</span>
+    <span>Independent Creative Studio</span>
+    <span>Available for select projects</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const form = e.target;
+  const status = document.getElementById('formStatus');
+  const btn = document.getElementById('submitBtn');
+  const data = new FormData(form);
+
+  btn.style.opacity = '0.6';
+  status.textContent = 'Sending...';
+
+  try{
+    const res = await fetch(form.action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    });
+    if(res.ok){
+      status.textContent = 'Sent. I\'ll get back to you within 48 hours.';
+      form.reset();
+    } else {
+      status.textContent = 'Something went wrong — email studio.byglyph@gmail.com directly.';
+    }
+  } catch(err){
+    status.textContent = 'Something went wrong — email studio.byglyph@gmail.com directly.';
+  } finally {
+    btn.style.opacity = '1';
+  }
+});
+</script>
+
+</body>
+</html>

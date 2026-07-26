@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "title": "Issue 01 — Lewis Hamilton",
+      "image": "images/sports/lewis1.jpeg",
+      "description": "New era, same hunger. A cover built around Hamilton's move to Ferrari, oversized 44 numerals against a warm gradient, red racing jacket carrying the whole story."
+    },
+    {
+      "title": "Issue 02 — Erling Haaland",
+      "image": "images/sports/HAALAND.png",
+      "description": "Born to score, destined to break records. Manchester City blue silhouette portrait with stat callouts and club branding, built for a striker known for ruthless efficiency."
+    },
+    {
+      "title": "Issue 03 — Tony Hawk",
+      "image": "images/sports/tony_hawk.png",
+      "description": "First to land the 900. San Diego skate energy with a bold green wordmark and halftone texture, capturing Hawk mid air above the vert ramp."
+    },
+    {
+      "title": "Issue 04 — Michael Phelps",
+      "image": "images/sports/PHELPS.png",
+      "description": "An Olympic profile portrait in cold blue duotone, water droplets frozen mid motion, built around the most decorated Olympian of all time."
+    }
+  ]
+}

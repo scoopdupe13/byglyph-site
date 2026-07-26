@@ -1,0 +1,80 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "images/uploads"
+
+collections:
+  - name: "sports"
+    label: "Sports Covers"
+    files:
+      - name: "sports"
+        label: "Sports Covers"
+        file: "data/sports.json"
+        fields:
+          - label: "Posters"
+            name: "items"
+            widget: "list"
+            summary: "{{title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "Description", name: "description", widget: "text" }
+
+  - name: "movies"
+    label: "Movies/Shows Posters"
+    files:
+      - name: "movies"
+        label: "Movies/Shows Posters"
+        file: "data/movies.json"
+        fields:
+          - label: "Standalone Posters"
+            name: "items"
+            widget: "list"
+            summary: "{{title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "Description", name: "description", widget: "text" }
+          - label: "Series"
+            name: "series"
+            widget: "object"
+            fields:
+              - { label: "Series Eyebrow Label", name: "eyebrow", widget: "string" }
+              - { label: "Series Title", name: "title", widget: "string" }
+              - { label: "Series Description", name: "description", widget: "text" }
+              - label: "Series Posters"
+                name: "items"
+                widget: "list"
+                summary: "{{title}}"
+                fields:
+                  - { label: "Badge Number (e.g. 01)", name: "badge", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Image", name: "image", widget: "image" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+  - name: "identity"
+    label: "Brand Identity"
+    files:
+      - name: "identity"
+        label: "Brand Identity"
+        file: "data/identity.json"
+        fields:
+          - label: "Brand Groups"
+            name: "groups"
+            widget: "list"
+            summary: "{{name}}"
+            fields:
+              - { label: "Label (e.g. Brand 01)", name: "label", widget: "string" }
+              - { label: "Brand Name", name: "name", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - label: "Images"
+                name: "images"
+                widget: "list"
+                summary: "{{title}}"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Image", name: "image", widget: "image" }
+                  - { label: "Description", name: "description", widget: "text" }
+                  - { label: "Show full image without cropping (use for logos/labels/flat graphics)", name: "contain", widget: "boolean", default: false, required: false }

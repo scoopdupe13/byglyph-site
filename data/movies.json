@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "title": "Dead Poets Society",
+      "image": "images/movies/dead_poets_society.png",
+      "description": "An unorthodox English teacher inspires his students to challenge conformity and seize the moment in a rigid boarding school. Vintage folded paper texture, warm yellow display type carrying the whole feel of the film."
+    },
+    {
+      "title": "The Office",
+      "image": "images/movies/the_office.png",
+      "description": "A mockumentary style tribute to Dunder Mifflin, built as a scrapbook of cast photography, bold black display type, and a cardboard cutout of Dwight labeled Liar."
+    },
+    {
+      "title": "How I Met Your Mother",
+      "image": "images/movies/how_i_met_your_mother.png",
+      "description": "Built around the yellow umbrella and MacLaren's Pub, high contrast yellow on black halftone texture nods to the show's most iconic visual clue."
+    },
+    {
+      "title": "La La Land",
+      "image": "images/movies/la_la_land.png",
+      "description": "Two dancers in silhouette under a single streetlight, purple and gold gradient capturing the film's dreamy Los Angeles glow."
+    }
+  ],
+  "series": {
+    "eyebrow": "Series — Celluloid",
+    "title": "Indian Cinema, Reduced to Shape",
+    "description": "A three part series revisiting Indian cinema classics through pure geometry. One shape system per film, no photography, no faces, just color and form doing the storytelling.",
+    "items": [
+      {
+        "badge": "01",
+        "title": "Dil Chahta Hai (2001)",
+        "image": "images/movies/dil_chahta_hai.png",
+        "description": "Three friends distilled into a triangle, circle, and square, set against a soft blue gradient."
+      },
+      {
+        "badge": "02",
+        "title": "Lagaan (2001)",
+        "image": "images/movies/lagaan.png",
+        "description": "Cricket stumps rising from cracked earth, rendered as a single dust colored mountain."
+      },
+      {
+        "badge": "03",
+        "title": "3 Idiots (2009)",
+        "image": "images/movies/three_idiots.png",
+        "description": "Three colored dots breaking free of a rigid red grid, a visual metaphor for nonconformity."
+      }
+    ]
+  }
+}
